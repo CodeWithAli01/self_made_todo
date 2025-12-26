@@ -1,0 +1,41 @@
+table {
+    width: 900px;
+    margin: 40px auto;
+    border-collapse: collapse;
+    background: #1a1a1a;        /* dark background */
+    border-radius: 10px;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    color: #eaeaea;             /* light text */
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+/* Header */
+th {
+    background: #111;           /* slightly darker */
+    color: #00e5ff;             /* neon-cyan accent */
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+}
+
+/* Rows */
+td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #333;
+    color: #ddd;
+    font-size: 14px;
+}
+
+/* subtle zebra effect */
+tr:nth-child(even) {
+    background: #202020;
+}
+
+/* Hover glow effect */
+tr:hover {
+    background: #2a2a2a;
+    transition: 0.25s;
+}

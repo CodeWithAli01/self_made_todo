@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block body_by %}
+ 
+
+<div class="form-container">
+        <form action="/update/{{todo.sno}}" method="POST">
+          <div>
+            <label for="title"><h2>update</h2></label>
+            <input class="i input" name="title" id="title" value="{{todo.title}}" type="text" placeholder="      Enter title" required>
+          </div>
+          <div> 
+            <label for="desc"><h2>Todo discription</h2></label>
+            <input class="input" name="desc" type="text" value="{{todo.desc}}" id="desc" placeholder="      Add discription" required>
+          </div>
+            <button type="submit">update</button>
+        </form>
+    </div>
+    <div class="di">
+
+    </div>
+</body>
+
+</html>
+{% endblock body_by %}

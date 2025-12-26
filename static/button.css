@@ -1,0 +1,41 @@
+/* Button container inside table cell */
+.table-btns {
+    display: flex;
+    gap: 8px;
+    flex-wrap: nowrap;    /* prevent buttons going to next line */
+    justify-content: flex-start;
+}
+
+/* Common button style */
+.delete-btn,
+.update-btn {
+    padding: 6px 14px;     /* slightly smaller (responsive) */
+    border-radius: 6px;
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-flex;
+    white-space: nowrap;   /* text never wraps */
+    flex-shrink: 1;        /* allow shrinking */
+    transition: 0.2s ease-in-out;
+    min-width: 70px;   
+    width: 50px;
+    margin-top: 5px;    /* never becomes too small */
+}
+
+/* Delete button */
+.delete-btn {
+    background-color: yellow;
+}
+.delete-btn:hover {
+    transform: scale(1.05);
+}
+
+/* Update button */
+.update-btn {
+    background-color: yellow;
+}
+.update-btn:hover {
+    transform: scale(1.05);
+}
